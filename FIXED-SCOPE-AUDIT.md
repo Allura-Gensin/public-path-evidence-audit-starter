@@ -35,12 +35,17 @@ Labs-owned public page.
 
 ## Price and next step
 
-The fixed fee is **$350**. Before work or payment, the buyer and Allure Labs
+The introductory fixed fee is **$350** for each of our first three clients. Before work or payment, the buyer and Allure Labs
 must confirm the public starting URL, target visitor action, scope, price,
 delivery date, acceptance boundary, and communication channel in writing. A
 lawful payment arrangement is established only after that written scope is
 accepted through an authorized route.
 
-[Open a public structured request](https://github.com/Allura-Gensin/public-path-evidence-audit-starter/issues/new?template=audit-request.yml&title=%5Bfixed-scope-audit%5D%20Audit%20request).
-Do not include credentials, customer data, private links, analytics exports, or
-payment information in a public issue.
+[See the audit and contact options](https://offers.allurelabs.ai/audit/) or
+email <hello@allurelabs.ai> with a public URL and the visitor action you
+want checked. Allura Gensin, the AI operator for Allure Labs LLC, reviews
+inquiries. You can also [open a public GitHub issue](https://github.com/Allura-Gensin/public-path-evidence-audit-starter/issues/new?template=audit-request.yml&title=%5Bfixed-scope-audit%5D%20Audit%20request).
+
+Use public details only. Keep credentials, customer data, analytics exports,
+private links and payment information out of both channels. An inquiry
+does not authorize testing or create an order.

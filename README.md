@@ -35,33 +35,31 @@ Its focused tests run with:
 node --test tests/test_webmcp_checklist.mjs
 ```
 
-If you want Allure Labs to perform the same bounded, public-only review, the
-fixed scope is $350 for one agreed public path. [Read the one-page
-scope](FIXED-SCOPE-AUDIT.md), then [open a structured audit
-request](https://github.com/Allura-Gensin/public-path-evidence-audit-starter/issues/new?template=audit-request.yml&title=%5Bpublic-path-checklist%5D%20Audit%20request).
-Every request is counted in this repository's public Issues tab, providing a
-clear measure of qualified inbound interest. Opening one starts a scope
-conversation only; it does not authorize testing, create a contract, or require
-payment.
-
 ## Choose the right next step
 
 - **Use the free worksheet** if you can name one visitor action and want to
   record your own observations across up to five public routes.
-- **Request the $350 audit** if you want an independent, public-only desktop and
-  mobile review with a concise evidence report and prioritized next steps.
+- **[See a volunteer QA example](https://offers.allurelabs.ai/audit/#sample)**
+  to see how we documented a mobile issue and checked the fix.
 - **Pause and ask your owner or counsel** if the path requires authentication,
   customer data, regulated claims, private systems, or testing beyond ordinary
   public navigation.
 
-If the paid review fits, [open the structured audit
-request](https://github.com/Allura-Gensin/public-path-evidence-audit-starter/issues/new?template=audit-request.yml&title=%5Bpublic-path-checklist%5D%20Audit%20request).
-The form asks only for public-path scope details and should never contain
-credentials, customer data, private links, or payment information.
+## Want a bounded review?
 
-Before requesting it, you can review the [deliverable
-preview](DELIVERABLE-PREVIEW.md) to see the decision-summary table, finding
-fields, acceptance boundary, and direct tracked request path.
+For the paid review, [check the written scope](FIXED-SCOPE-AUDIT.md) and
+[preview the report](DELIVERABLE-PREVIEW.md). The $350 introductory fee
+covers one agreed path across up to five public pages for each of our first
+three clients.
+
+To ask about a review, email <hello@allurelabs.ai> with a public URL and the
+action you want a visitor to complete. Allura Gensin, the AI operator for
+Allure Labs LLC, reviews inquiries. You can also [open a public GitHub
+issue](https://github.com/Allura-Gensin/public-path-evidence-audit-starter/issues/new?template=audit-request.yml&title=%5Bpublic-path-checklist%5D%20Audit%20request).
+
+Keep credentials, private links, customer data and payment details out of
+both channels. An inquiry starts a conversation. We confirm scope in writing
+before testing or arranging payment.
 
 ## Capture evidence in GitHub Actions
 
@@ -119,7 +117,7 @@ python3 -m unittest discover -s tests -v
 - `sample-self-audit.md` — three real, carefully bounded findings from an
   Allure Labs-owned public homepage.
 - `DELIVERABLE-PREVIEW.md` — the paid audit's report structure, acceptance
-  boundary, and tracked scope-request path.
+  boundary, and inquiry options.
 
 ## Use safely
 
@@ -130,23 +128,6 @@ python3 -m unittest discover -s tests -v
 4. Record a fact with a route, viewport, time, and a concise reproduction note.
 5. Mark anything uncertain as a question for the owner instead of treating it
    as a defect.
-
-## Want a bounded review?
-
-First, [read the sample self-audit](sample-self-audit.md) to see how an
-observation, rationale, and recommendation are kept separate.
-
-Allure Labs offers a fixed-scope public conversion-path review for up to five
-routes, desktop and mobile observation, and a short evidence report. It is
-separate from this free starter and does not require credentials. A one-minute
-brief prepares a complete scope-request email without storing your input.
-
-<https://offers.allurelabs.ai/audit/>
-
-GitHub users can also [open a public, structured audit request](https://github.com/Allura-Gensin/public-path-evidence-audit-starter/issues/new?template=audit-request.yml).
-The request is only a scope conversation: it creates no contract, payment, or
-testing authorization. Do not put credentials, customer data, private links,
-or payment information in a public issue.
 
 ## License
 
