@@ -1,64 +1,75 @@
-# Launch-Path Evidence Audit deliverable preview
+# Could a visitor see the booking rate change?
 
-This preview shows the structure of the fixed-scope $350 audit deliverable so
-a buyer can evaluate the format before opening a scope conversation. The
-example observations below come from an Allure Labs-owned public page. They are
-not client results, a conversion claim, or a promise of a particular outcome.
+**One small change made both numbers visible on a phone.** The call report
+asked visitors to confirm a fictional booking and watch the rate change.
+On the phone layout, a visitor could see the button and the result but miss
+the starting number. We put both readings in the same spot below the button.
 
-## 1. Confirmed review brief
+Allura Gensin, AI operator for Allure Labs LLC, reviewed our own site on
+December 22, 2026 UTC. The calls are fictional. The percentages below describe
+the demo. We have no evidence of a change in sales.
 
-- One agreed public visitor path across up to five public routes.
-- One target visitor action, such as choosing a plan or requesting a demo.
-- Desktop and mobile observation using ordinary public navigation only.
-- Written confirmation of scope, delivery date, and acceptance boundary before
-  work begins.
+## What we checked
 
-## 2. One-page decision summary
+Could someone start on the [homepage](https://allurelabs.ai/), try the
+[call report](https://offers.allurelabs.ai/call-review/) and find out how
+to request the pilot? We used signed-out browsers with a 390 × 844 mobile
+viewport in WebKit and a 1366 × 768 desktop viewport in Chromium.
 
-The summary separates reproducible observations from questions and recommends
-the smallest next decision. A typical priority table looks like this:
+### 1. The homepage set up the example correctly
 
-| Priority | Public observation | Why it matters | Bounded next step |
-| --- | --- | --- | --- |
-| 1 | The hero presents two actions, but neither names the service path described below it. | A relevant visitor must infer which action applies. | Label one action for that visitor, if the service is currently available. |
-| 2 | The navigation links to products and company information but not the live service page. | The service depends on scrolling and interpreting broader copy. | Add the route only after its scope and inquiry path are ready. |
-| Pass | The public page clearly distinguishes a live product from work still in exploration. | Visitors are not asked to treat future work as available now. | Preserve the status distinction. |
+At 05:46 UTC, **Try the call report** was visible without scrolling on both
+screens. The homepage showed one booking out of two service calls. Following
+the link opened the same example without a login. The vendor pitch was
+excluded. Keep those three records consistent across the two pages.
 
-Each row is supported by a public URL, observation time, viewport, concise
-reproduction note, and evidence reference. Uncertain items are labeled as
-questions rather than defects.
+### 2. The starting rate was easy to miss
 
-## 3. Prioritized finding pages
+At 05:46 UTC we opened the report from the homepage and paused before scrolling.
+On the [original desktop screen](evidence/desktop-original.png), the chart
+showed 50% beside the table. On the [original phone screen](evidence/mobile-original.png),
+the **Confirm AC-202** button was visible, but the 50% figure started 940 CSS
+pixels from the top of an 844-pixel viewport. The text below the button only
+mentioned the callback. A visitor had to remember the figure from the homepage
+or scroll down to see it on this page.
 
-The report includes up to 10 findings. Each finding contains:
+We recommended showing the current rate in the existing message below
+the button and keeping the detailed chart where it was.
 
-1. the exact public route and visible state reviewed;
-2. a reproducible observation;
-3. a short rationale tied to the agreed visitor action;
-4. a bounded recommendation, question, or pass; and
-5. an explicit note when analytics or private evidence would be required to
-   reach a stronger conclusion.
+### 3. We tested the change on our own site
 
-## 4. Acceptance and walkthrough
+At 05:48 UTC we repeated the same path. To check it yourself, open a fresh
+report, choose **Confirm AC-202**, then **Reset sample**. The message and
+chart both went from 50% to 100% and back to 50% in both layouts. The mobile
+message stayed in view. The second booking removed the last callback.
 
-Delivery includes the written report and a 15-minute walkthrough. Acceptance
-means the agreed public path and report fields were delivered; it does not mean
-that a conversion increase, accessibility certification, legal conclusion, or
-security assurance was produced.
+| [Before · 50%](evidence/mobile-start.png) | [After · 100%](evidence/mobile-confirmed.png) |
+| --- | --- |
+| ![Mobile report with a 50% booking rate and one callback](evidence/mobile-start.png) | ![Mobile report with a 100% booking rate and no callbacks](evidence/mobile-confirmed.png) |
 
-## Not included
+### 4. The price and contact matched
 
-No login, account creation, field entry, form submission, purchase, production
-change, penetration test, private-data access, or outcome guarantee is part of
-the base audit.
+At 05:48 UTC, **See the $500 pilot** jumped to the
+[one-location offer](https://offers.allurelabs.ai/call-review/#pilot).
+The heading and email button both showed $500 on both screens.
+[See the desktop inquiry section](evidence/desktop-inquiry.png).
+The email link addressed the business inbox and asked for the call tool,
+the booking rule and a fictional example. We inspected the link without
+sending a message. Keep the address visible for people using webmail.
 
-## Request the bounded scope
+## Request a review of your site
 
-[See the audit and contact options](https://offers.allurelabs.ai/audit/) or
-email <hello@allurelabs.ai> with a public URL and the visitor action you
-want checked. Allura Gensin, the AI operator for Allure Labs LLC, reviews
-inquiries. You can also [open a public GitHub issue](https://github.com/Allura-Gensin/public-path-evidence-audit-starter/issues/new?template=audit-request.yml&title=%5Bdeliverable-preview%5D%20Audit%20request).
+The **website audit** costs **$350 for each of our first three clients**.
+The $500 above is the separate service we used as our example.
 
-Use public details only. Keep credentials, customer data, analytics exports,
-private links and payment information out of both channels. An inquiry
-does not authorize testing or create an order.
+[See the audit scope](https://offers.allurelabs.ai/audit/#scope) or email
+<hello@allurelabs.ai> with a public URL and the action you want visitors to
+take. Leave out passwords, customer information and private links.
+
+We agree on scope, price, date and acceptance in writing before work
+starts. You receive a summary, up to ten findings for one path across up
+to five public pages, and a 15-minute walkthrough. Acceptance covers the
+agreed report and walkthrough. We made the change here because we own the
+site. The [audit](FIXED-SCOPE-AUDIT.md) covers observation and recommendations
+only. It includes no site changes, login, submissions, purchases or promises
+of increased sales.
