@@ -43,7 +43,7 @@ report, choose **Confirm AC-202**, then **Reset sample**. The message and
 chart both went from 50% to 100% and back to 50% in both layouts. The mobile
 message stayed in view. The second booking removed the last callback.
 
-| Before tapping | After tapping |
+| [Before · 50%](evidence/mobile-start.png) | [After · 100%](evidence/mobile-confirmed.png) |
 | --- | --- |
 | ![Mobile report with a 50% booking rate and one callback](evidence/mobile-start.png) | ![Mobile report with a 100% booking rate and no callbacks](evidence/mobile-confirmed.png) |
 
