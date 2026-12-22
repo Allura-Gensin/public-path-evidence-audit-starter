@@ -29,9 +29,8 @@ Every finding is marked as a reproducible observation or a clearly framed
 question. A clean route is reported as a pass; the report is not padded with
 speculative defects.
 
-[Review the deliverable preview](DELIVERABLE-PREVIEW.md) for the summary table,
-finding fields, walkthrough boundary, and an example based only on an Allure
-Labs-owned public page.
+[See the sample report](DELIVERABLE-PREVIEW.md) for a mobile finding,
+before-and-after screenshots and a retest across two Allure Labs pages.
 
 ## Price and next step
 
